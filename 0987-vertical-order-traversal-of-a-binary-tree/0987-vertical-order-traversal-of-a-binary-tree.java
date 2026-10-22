@@ -60,7 +60,7 @@ class Solution {
             return Integer.compare(a[2],b[2]);
         });
 
-        // this loop does work of clubing of same row
+        // This loop groups nodes belonging to the same COLUMN, not the same row.
         int prevCol = Integer.MIN_VALUE;
         for(int[] x : l){
             int col = x[1];
