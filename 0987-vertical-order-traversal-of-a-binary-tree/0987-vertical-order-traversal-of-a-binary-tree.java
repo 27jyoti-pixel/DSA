@@ -14,12 +14,11 @@
  * }
  */
 class Solution {
-
-    class Pair{
+     class Pair{
         TreeNode root;
         int row;
         int col;
-        
+
         Pair(TreeNode root,int row,int col){
             this.root = root;
             this.row = row;
@@ -29,32 +28,32 @@ class Solution {
 
     public List<List<Integer>> verticalTraversal(TreeNode root) {
         List<List<Integer>> ans = new ArrayList<>();
+
         Queue<Pair> q = new LinkedList<>();
-        Pair p = new Pair(root,0,0);
-        q.offer(p);
+        q.offer(new Pair(root,0,0));
 
         List<int[]> l = new ArrayList<>();
-
         while(!q.isEmpty()){
             int sz = q.size();
 
             for(int i=0;i<sz;i++){
-                Pair t = q.poll();
-                TreeNode x = t.root;
-                int row = t.row;
-                int col = t.col;
-                l.add(new int[]{row,col,x.val});
+                Pair x = q.poll();
+                int row = x.row;
+                int col = x.col;
+                int val = x.root.val;
 
-                if(x.left!=null){
-                    q.offer(new Pair(x.left,row+1,col-1));
+                l.add(new int[]{row,col,val});
+
+                if(x.root.left!=null){
+                    q.offer(new Pair(x.root.left,row+1,col-1));
                 }
 
-                if(x.right!=null){
-                    q.offer(new Pair(x.right,row+1,col+1));
+                if(x.root.right!=null){
+                    q.offer(new Pair(x.root.right,row+1,col+1));
                 }
             }
         }
-        
+
         l.sort((a,b)->{
             if(a[1]!=b[1]) return Integer.compare(a[1],b[1]);
             if(a[0]!=b[0]) return Integer.compare(a[0],b[0]);
@@ -73,6 +72,7 @@ class Solution {
 
             ans.get(ans.size()-1).add(val);
         }
+
         return ans;
     }
 }
