@@ -29,14 +29,6 @@ class Solution {
                 }
             }
         }   
-        
-        for(int i=0;i<mat.length;i++){
-            for(int j=0;j<mat.length;j++){
-                if(i==j) {
-                    mat[i][j] = 1;
-                }
-            }
-        }
 
         for(int i=0;i<queries.length;i++){
             int u = queries[i][0];
