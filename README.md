@@ -24,11 +24,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,4 +45,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 <!---LeetCode Topics End-->
