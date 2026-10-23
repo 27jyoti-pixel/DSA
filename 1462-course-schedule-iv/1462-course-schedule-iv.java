@@ -38,18 +38,9 @@ class Solution {
             }
         }
 
-        for(int[] x : mat){
-            for(int y : x){
-                System.out.print(y+" ");
-            }
-            System.out.println();
-        }
         for(int i=0;i<queries.length;i++){
             int u = queries[i][0];
             int v = queries[i][1];
-
-            System.out.println(u);
-            System.out.println(v);
 
             if(mat[u][v] == 1) {
                 ans.set(i,true);
