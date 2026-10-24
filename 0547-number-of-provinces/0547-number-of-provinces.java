@@ -48,7 +48,7 @@ class Solution {
     public int findCircleNum(int[][] isConnected) {
         DSU d = new DSU(isConnected.length,isConnected);
         for(int i=0;i<isConnected.length;i++){
-            for(int j=i+1;j<isConnected.length;j++){
+            for(int j=0;j<isConnected.length;j++){
                 if(isConnected[i][j]==1) d.union(i,j);
             }
         }
