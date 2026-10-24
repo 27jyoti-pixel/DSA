@@ -23,12 +23,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/27jyoti-pixel/DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/27jyoti-pixel/DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 ## Sorting
@@ -48,9 +50,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/27jyoti-pixel/DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/27jyoti-pixel/DSA/tree/main/0547-number-of-provinces/) | Medium |
 <!---LeetCode Topics End-->
