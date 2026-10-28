@@ -6,10 +6,6 @@ class Solution {
             if(n.charAt(i)=='1') sb.append('0');
             else sb.append('1');
         }
-
-        // System.out.println(n);
-        // System.out.println(sb);
-        // System.out.println(Integer.parseInt(sb.toString(),2));
         return Integer.parseInt(sb.toString(),2);
     }
 }
