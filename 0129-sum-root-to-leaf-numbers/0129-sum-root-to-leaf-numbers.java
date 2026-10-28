@@ -18,7 +18,6 @@ class Solution {
         StringBuilder sb = new StringBuilder();
         List<Integer> st = new ArrayList<>();
         helper(root,sb,st);
-        System.out.println(st);
         int ans = 0;
         for(int x : st){
             ans+=x;
