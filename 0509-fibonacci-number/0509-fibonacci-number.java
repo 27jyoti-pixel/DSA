@@ -1,19 +1,13 @@
 class Solution {
     public int fib(int n) {
+        if(n==0) return 0;
+        if(n==1) return 1;
         int[] dp = new int[n+1];
-        Arrays.fill(dp,-1);
-        for(int i=0;i<=n;i++){
-            int x = helper(i,dp);
-            dp[i] = x;
-        }
-
+        dp[0] = 0;
+        dp[1] = 1;
+        for(int i=2;i<dp.length;i++){
+            dp[i] = dp[i-1]+dp[i-2];
+        }   
         return dp[n];
-    }
-
-    public int helper(int i,int[] dp){
-        if(i==0) return 0;
-        if(i==1) return 1;
-        if(dp[i]!=-1) return dp[i];
-        return helper(i-1,dp)+helper(i-2,dp);
     }
 }
