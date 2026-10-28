@@ -1,15 +1,14 @@
 class Solution {
     public int climbStairs(int n) {
         int[] dp = new int[n+1];
-        Arrays.fill(dp,-1);
-        return helper(n,dp);
-    }
+        if(n==1) return 1;
+        dp[0] = 0;
+        dp[1] = 1;
+        dp[2] = 2;
 
-    public int helper(int i,int[] dp){
-        if(i==1) return 1;
-        if(i==2) return 2;
-        if(dp[i]!=-1) return dp[i];
-
-        return dp[i] = helper(i-1,dp)+helper(i-2,dp);
+        for(int i=3;i<=n;i++){
+            dp[i] = dp[i-1]+dp[i-2];
+        }
+        return dp[n];
     }
 }
