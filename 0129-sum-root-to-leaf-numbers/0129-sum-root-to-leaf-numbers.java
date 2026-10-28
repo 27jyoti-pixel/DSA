@@ -16,16 +16,16 @@
 class Solution {
     public int sumNumbers(TreeNode root) {
         StringBuilder sb = new StringBuilder();
-        List<Integer> st = new ArrayList<>();
-        helper(root,sb,st);
+        List<Integer> l = new ArrayList<>();
+        helper(root,sb,l);
         int ans = 0;
-        for(int x : st){
+        for(int x : l){
             ans+=x;
         }
         return ans;
     }
 
-    public void helper(TreeNode root,StringBuilder sb,List<Integer> st){
+    public void helper(TreeNode root,StringBuilder sb,List<Integer> l){
         if(root==null){
             return;
         }
@@ -33,11 +33,11 @@ class Solution {
         sb.append(root.val);
 
         if(root.left==null && root.right==null){
-            st.add(Integer.parseInt(sb.toString()));
+            l.add(Integer.parseInt(sb.toString()));
         }
 
-        helper(root.left,sb,st);
-        helper(root.right,sb,st);
+        helper(root.left,sb,l);
+        helper(root.right,sb,l);
         sb.deleteCharAt(sb.length()-1);
     }
 }
