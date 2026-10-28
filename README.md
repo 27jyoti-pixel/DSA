@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0476-number-complement](https://github.com/27jyoti-pixel/DSA/tree/main/0476-number-complement/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
