@@ -10,7 +10,6 @@ class Solution {
             i++;
         }
 
-        System.out.println(l);
         for(int x : l){
             min = Math.min(min,x);
         }
