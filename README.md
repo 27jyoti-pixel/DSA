@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/27jyoti-pixel/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -76,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/27jyoti-pixel/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
