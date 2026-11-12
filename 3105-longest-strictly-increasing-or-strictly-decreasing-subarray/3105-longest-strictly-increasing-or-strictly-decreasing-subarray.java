@@ -1,45 +1,26 @@
 class Solution {
     public int longestMonotonicSubarray(int[] nums) {
-        int len = 1;
         int n = nums.length;
-        List<List<Integer>> a = new ArrayList<>();
-
+        int len = 1;
+        int inc = 1 , dec = 1;
         for(int i=0;i<n;i++){
-            for(int j=i;j<n;j++){
-                List<Integer> x = new ArrayList<>();
-                boolean inc = true;
-                for(int k=i;k<=j;k++){
-                    if(k+1<=j && nums[k]>=nums[k+1]){
-                        inc = false;
-                        break;
-                    }
-                    x.add(nums[k]);
-                }
-                if(inc){
-                    a.add(x);
-                }
+            if(i+1<n && nums[i]>nums[i+1]){
+                inc = 1;
+                dec++;
             }
 
-            for(int j=i;j<n;j++){
-                List<Integer> x = new ArrayList<>();
-                boolean dec = true;
-                for(int k=i;k<=j;k++){
-                    if(k+1<=j && nums[k]<=nums[k+1]){
-                        dec = false;
-                        break;
-                    }
-                    x.add(nums[k]);
-                }
-                if(dec){
-                    a.add(x);
-                }
+            else if(i+1<n && nums[i]<nums[i+1]){
+                inc++;
+                dec = 1;
             }
-        }
 
-        for(List<Integer> x : a){
-            len = Math.max(len,x.size());
-        }
+            else{
+                inc = 1;
+                dec = 1;
+            }
 
+            len = Math.max(len,Math.max(dec,inc));
+        }
         return len;
     }
 }
