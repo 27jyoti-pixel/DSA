@@ -15,32 +15,18 @@
  */
 class Solution {
     public boolean leafSimilar(TreeNode root1, TreeNode root2) {
-        LinkedHashMap<Integer,Integer> mp = new LinkedHashMap<>();
-        helper(root1,mp);
-        LinkedHashMap<Integer,Integer> mp2 = new LinkedHashMap<>();
-        helper(root2,mp2);
-
         List<Integer> l = new ArrayList<>();
-        for(Map.Entry<Integer,Integer> e : mp.entrySet()){
-            for(int i=0;i<=e.getValue();i++){
-                l.add(e.getKey());
-            }
-        }
-
+        helper(root1,l);
         List<Integer> l2 = new ArrayList<>();
-        for(Map.Entry<Integer,Integer> e2 : mp2.entrySet()){
-            for(int i=0;i<=e2.getValue();i++){
-                l2.add(e2.getKey());
-            }
-        }
+        helper(root2,l2);
         
         return l.equals(l2);
     }
 
-    public void helper(TreeNode root,LinkedHashMap<Integer,Integer> mp){
+    public void helper(TreeNode root,List<Integer> l){
         if(root==null) return;
-        if(root.left==null && root.right==null) mp.put(root.val,mp.getOrDefault(root.val,0)+1);
-        helper(root.left,mp);
-        helper(root.right,mp);
+        if(root.left==null && root.right==null) l.add(root.val);
+        helper(root.left,l);
+        helper(root.right,l);
     }
 }
