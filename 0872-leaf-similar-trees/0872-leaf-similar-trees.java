@@ -34,8 +34,6 @@ class Solution {
             }
         }
         
-        System.out.println(l);
-        System.out.println(l2);
         return l.equals(l2);
     }
 
