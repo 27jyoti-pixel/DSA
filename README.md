@@ -178,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/27jyoti-pixel/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/27jyoti-pixel/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
