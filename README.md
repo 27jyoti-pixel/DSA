@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0746-min-cost-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/27jyoti-pixel/DSA/tree/main/0985-sum-of-even-numbers-after-queries/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -97,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/27jyoti-pixel/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -173,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -184,4 +187,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 <!---LeetCode Topics End-->
