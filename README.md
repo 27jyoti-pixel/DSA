@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Binary Tree
@@ -147,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
@@ -195,4 +198,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
