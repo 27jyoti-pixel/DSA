@@ -12,7 +12,6 @@ class Solution {
                     return true;
                 }else{
                     n-=prev;
-                    System.out.println("bob : "+n);
                     prev--;
                 }
             }else{
@@ -20,7 +19,6 @@ class Solution {
                     return false;
                 }else{
                     n-=prev;
-                    System.out.println("alice : "+n);
                     prev--;
                 }
             }
