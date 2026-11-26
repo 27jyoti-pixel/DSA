@@ -10,18 +10,14 @@ class Solution {
             if(i%2!=0){
                 if(n-prev<0){
                     return true;
-                }else{
-                    n-=prev;
-                    prev--;
                 }
             }else{
                 if(n-prev<0){
                     return false;
-                }else{
-                    n-=prev;
-                    prev--;
                 }
             }
+            n-=prev;
+            prev--;
             i++;
         }
 
