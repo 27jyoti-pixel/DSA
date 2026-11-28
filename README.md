@@ -108,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
 | [0338-counting-bits](https://github.com/27jyoti-pixel/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/27jyoti-pixel/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/27jyoti-pixel/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
