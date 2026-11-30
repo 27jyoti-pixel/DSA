@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/27jyoti-pixel/DSA/tree/main/0985-sum-of-even-numbers-after-queries/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0001-two-sum/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/27jyoti-pixel/DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Tree
@@ -202,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
