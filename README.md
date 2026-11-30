@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3360-stone-removal-game](https://github.com/27jyoti-pixel/DSA/tree/main/3360-stone-removal-game/) | Easy |
@@ -129,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0338-counting-bits](https://github.com/27jyoti-pixel/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0476-number-complement](https://github.com/27jyoti-pixel/DSA/tree/main/0476-number-complement/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/27jyoti-pixel/DSA/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -140,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
