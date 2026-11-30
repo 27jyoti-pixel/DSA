@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/27jyoti-pixel/DSA/tree/main/0985-sum-of-even-numbers-after-queries/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/27jyoti-pixel/DSA/tree/main/3360-stone-removal-game/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -196,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/27jyoti-pixel/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/27jyoti-pixel/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/27jyoti-pixel/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
