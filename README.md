@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0064-minimum-path-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/27jyoti-pixel/DSA/tree/main/0078-subsets/) | Medium |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
@@ -113,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0064-minimum-path-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0064-minimum-path-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
