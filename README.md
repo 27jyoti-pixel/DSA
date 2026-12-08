@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/27jyoti-pixel/DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -206,6 +207,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## String
 | Problem Name | Difficulty |
