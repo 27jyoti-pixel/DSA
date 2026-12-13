@@ -35,11 +35,9 @@ class Solution {
             return;
         }
 
-        if(i<nums.length){
-            x.add(nums[i]);
-            helper(nums,l,x,i+1);
-            x.remove(x.size()-1);
-        }
+        x.add(nums[i]);
+        helper(nums,l,x,i+1);
+        x.remove(x.size()-1);
 
         helper(nums,l,x,i+1);
     }
