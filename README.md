@@ -183,12 +183,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/27jyoti-pixel/DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/27jyoti-pixel/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/27jyoti-pixel/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
@@ -232,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/27jyoti-pixel/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/27jyoti-pixel/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/27jyoti-pixel/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/27jyoti-pixel/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
