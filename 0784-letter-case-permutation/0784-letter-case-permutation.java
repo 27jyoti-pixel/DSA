@@ -11,9 +11,7 @@ class Solution {
             }
         }
 
-        System.out.println(x);
         helper(ans,x.toString(),0,new StringBuilder());
-        System.out.println(ans);
         return ans;
     }
 
