@@ -26,7 +26,6 @@ class Solution {
             helper(ans,s,i+1,sb);
             sb.deleteCharAt(sb.length()-1);
         }else{
-            int len = sb.length();
             sb.append(s.charAt(i));
             helper(ans,s,i+1,sb);
             sb.deleteCharAt(sb.length()-1);
