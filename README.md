@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0064-minimum-path-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/27jyoti-pixel/DSA/tree/main/0118-pascals-triangle/) | Easy |
@@ -230,6 +231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
@@ -278,6 +280,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/27jyoti-pixel/DSA/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/27jyoti-pixel/DSA/tree/main/0078-subsets/) | Medium |
@@ -287,4 +290,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/27jyoti-pixel/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
