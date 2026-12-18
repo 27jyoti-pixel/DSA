@@ -151,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0338-counting-bits](https://github.com/27jyoti-pixel/DSA/tree/main/0338-counting-bits/) | Easy |
 | [0476-number-complement](https://github.com/27jyoti-pixel/DSA/tree/main/0476-number-complement/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
+| [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/27jyoti-pixel/DSA/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
@@ -231,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/27jyoti-pixel/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -280,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0047-permutations-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/27jyoti-pixel/DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0090-subsets-ii/) | Medium |
+| [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
