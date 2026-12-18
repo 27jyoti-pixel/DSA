@@ -24,13 +24,15 @@ class Solution {
         if(!(s.charAt(i)>='a' && s.charAt(i)<='z')){
             sb.append(s.charAt(i));
             helper(ans,s,i+1,sb);
+            sb.deleteCharAt(sb.length()-1);
         }else{
             int len = sb.length();
             sb.append(s.charAt(i));
             helper(ans,s,i+1,sb);
-            sb.setLength(len);
+            sb.deleteCharAt(sb.length()-1);
             sb.append((char)(s.charAt(i)-'a'+'A'));
             helper(ans,s,i+1,sb);
+            sb.deleteCharAt(sb.length()-1);
         }
 
     }
