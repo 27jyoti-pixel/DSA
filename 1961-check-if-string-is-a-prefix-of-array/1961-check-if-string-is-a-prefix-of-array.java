@@ -11,10 +11,6 @@ class Solution {
 
         int k = 0 , l = 0 ;
 
-        for(String o : temp){
-            System.out.println(o);
-        }
-
         int len = 0;
         while(k<temp.length){
             if(temp[k]==null) return false;
