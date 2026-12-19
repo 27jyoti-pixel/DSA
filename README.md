@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/27jyoti-pixel/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -196,6 +197,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/27jyoti-pixel/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Minimax
@@ -239,6 +241,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/27jyoti-pixel/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/27jyoti-pixel/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/27jyoti-pixel/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/27jyoti-pixel/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
