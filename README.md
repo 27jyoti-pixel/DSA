@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/27jyoti-pixel/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/27jyoti-pixel/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -292,9 +293,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/27jyoti-pixel/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/27jyoti-pixel/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/27jyoti-pixel/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
