@@ -4,7 +4,7 @@ class Solution {
         while(n!=0){
             int x = n&1;
             if(x==1) count++;
-            n/=2;
+            n = n>>1;
         }
 
         return count;
