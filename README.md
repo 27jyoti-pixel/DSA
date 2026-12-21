@@ -117,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/27jyoti-pixel/DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/27jyoti-pixel/DSA/tree/main/0191-number-of-1-bits/) | Easy |
@@ -190,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/27jyoti-pixel/DSA/tree/main/0985-sum-of-even-numbers-after-queries/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/27jyoti-pixel/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -240,6 +243,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/27jyoti-pixel/DSA/tree/main/0022-generate-parentheses/) | Medium |
+| [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
