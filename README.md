@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2104-sum-of-subarray-ranges](https://github.com/27jyoti-pixel/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/27jyoti-pixel/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/27jyoti-pixel/DSA/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/27jyoti-pixel/DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -159,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1009-complement-of-base-10-integer](https://github.com/27jyoti-pixel/DSA/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/27jyoti-pixel/DSA/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/27jyoti-pixel/DSA/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/27jyoti-pixel/DSA/tree/main/3307-find-the-k-th-character-in-string-game-ii/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
