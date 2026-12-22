@@ -16,7 +16,6 @@ class Solution {
         }
 
         Collections.sort(l,(a,b)->mp.getOrDefault(a,0)-mp.getOrDefault(b,0));
-        System.out.println(l);
         int x = l.size()-k;
 
         for(int i=0;i<l.size();i++){
