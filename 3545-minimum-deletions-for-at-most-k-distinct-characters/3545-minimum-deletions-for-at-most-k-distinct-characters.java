@@ -20,7 +20,6 @@ class Solution {
 
         for(int i=0;i<l.size();i++){
             if(x-->0){
-                System.out.println(mp.get(l.get(i)));
                 count+=mp.get(l.get(i));
             }
         }
