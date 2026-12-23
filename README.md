@@ -209,6 +209,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0344-reverse-string](https://github.com/27jyoti-pixel/DSA/tree/main/0344-reverse-string/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
@@ -252,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0151-reverse-words-in-a-string](https://github.com/27jyoti-pixel/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0344-reverse-string](https://github.com/27jyoti-pixel/DSA/tree/main/0344-reverse-string/) | Easy |
 | [0784-letter-case-permutation](https://github.com/27jyoti-pixel/DSA/tree/main/0784-letter-case-permutation/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/27jyoti-pixel/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
