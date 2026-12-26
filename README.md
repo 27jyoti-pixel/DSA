@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/27jyoti-pixel/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/27jyoti-pixel/DSA/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/27jyoti-pixel/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/27jyoti-pixel/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/27jyoti-pixel/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/27jyoti-pixel/DSA/tree/main/2256-minimum-average-difference/) | Medium |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/27jyoti-pixel/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/27jyoti-pixel/DSA/tree/main/3307-find-the-k-th-character-in-string-game-ii/) | Hard |
 | [3360-stone-removal-game](https://github.com/27jyoti-pixel/DSA/tree/main/3360-stone-removal-game/) | Easy |
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/27jyoti-pixel/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/27jyoti-pixel/DSA/tree/main/3307-find-the-k-th-character-in-string-game-ii/) | Hard |
 ## Binary Search
@@ -212,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/27jyoti-pixel/DSA/tree/main/0067-add-binary/) | Medium |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/27jyoti-pixel/DSA/tree/main/0985-sum-of-even-numbers-after-queries/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/27jyoti-pixel/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/27jyoti-pixel/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/27jyoti-pixel/DSA/tree/main/3360-stone-removal-game/) | Easy |
@@ -343,6 +347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/27jyoti-pixel/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/27jyoti-pixel/DSA/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
