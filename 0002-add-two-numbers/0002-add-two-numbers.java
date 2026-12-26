@@ -56,12 +56,10 @@ class Solution {
             return;
         }
 
-        if(t1!=null && t2!=null){
-            int sum = t1.val+t2.val+carry;
-            ans.next = new ListNode(sum%10);
-            ans = ans.next;
-            carry = sum/10;
-        }
+        int sum = t1.val+t2.val+carry;
+        ans.next = new ListNode(sum%10);
+        ans = ans.next;
+        carry = sum/10;
 
         if(t1!=null) t1=t1.next;
         if(t2!=null) t2=t2.next;
