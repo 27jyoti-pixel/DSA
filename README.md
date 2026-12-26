@@ -193,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/27jyoti-pixel/DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0509-fibonacci-number](https://github.com/27jyoti-pixel/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/27jyoti-pixel/DSA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/27jyoti-pixel/DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
@@ -254,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/27jyoti-pixel/DSA/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/27jyoti-pixel/DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/27jyoti-pixel/DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
