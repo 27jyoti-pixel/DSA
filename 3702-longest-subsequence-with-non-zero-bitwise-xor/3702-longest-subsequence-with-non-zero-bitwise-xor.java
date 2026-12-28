@@ -14,8 +14,6 @@ class Solution {
             xor^=x;
         }
 
-        System.out.println(xor);
-
         if(zero) return 0;
         if(xor==0) return nums.length-1;
         return nums.length;
