@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/27jyoti-pixel/DSA/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/27jyoti-pixel/DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/27jyoti-pixel/DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/27jyoti-pixel/DSA/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/27jyoti-pixel/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/27jyoti-pixel/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -184,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/27jyoti-pixel/DSA/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/27jyoti-pixel/DSA/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/27jyoti-pixel/DSA/tree/main/3307-find-the-k-th-character-in-string-game-ii/) | Hard |
+| [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/27jyoti-pixel/DSA/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
