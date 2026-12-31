@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/27jyoti-pixel/DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0198-house-robber](https://github.com/27jyoti-pixel/DSA/tree/main/0198-house-robber/) | Medium |
 | [0268-missing-number](https://github.com/27jyoti-pixel/DSA/tree/main/0268-missing-number/) | Easy |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/27jyoti-pixel/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0518-coin-change-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0518-coin-change-ii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/27jyoti-pixel/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0877-stone-game](https://github.com/27jyoti-pixel/DSA/tree/main/0877-stone-game/) | Medium |
@@ -95,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0047-permutations-ii](https://github.com/27jyoti-pixel/DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0075-sort-colors](https://github.com/27jyoti-pixel/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0268-missing-number](https://github.com/27jyoti-pixel/DSA/tree/main/0268-missing-number/) | Easy |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/27jyoti-pixel/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/27jyoti-pixel/DSA/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/27jyoti-pixel/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -198,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/27jyoti-pixel/DSA/tree/main/0064-minimum-path-sum/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/27jyoti-pixel/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/27jyoti-pixel/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -215,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0268-missing-number](https://github.com/27jyoti-pixel/DSA/tree/main/0268-missing-number/) | Easy |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/27jyoti-pixel/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/27jyoti-pixel/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -374,4 +378,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/27jyoti-pixel/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/27jyoti-pixel/DSA/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/27jyoti-pixel/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 <!---LeetCode Topics End-->
