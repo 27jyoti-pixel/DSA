@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/27jyoti-pixel/DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/27jyoti-pixel/DSA/tree/main/0684-redundant-connection/) | Medium |
 | [1462-course-schedule-iv](https://github.com/27jyoti-pixel/DSA/tree/main/1462-course-schedule-iv/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/27jyoti-pixel/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
