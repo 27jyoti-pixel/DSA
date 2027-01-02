@@ -7,7 +7,6 @@ class Solution {
                 st.add(s.charAt(i)-'0');
             }
         }
-        System.out.println(st);
 
         if(st.size()<=1) return -1;
         int sec = -1;
